@@ -16,5 +16,5 @@ Rough design of the Game Over screen, showing total score and enemy count, as we
 ![](http://i.imgur.com/4iFLE9H.png)
 Second iteration of the main menu targets floating in air. Cut a target to select one.
 
-![](http://imgur.com/fzGLpdb) 
+![](http://i.imgur.com/fzGLpdb.png) 
 Second iteration of the death screen.  Cut a hanging banner to select one.

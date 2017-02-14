@@ -1,4 +1,4 @@
-This project is going to be a combat simulation in which you fight various AI opponents one on one using weapons in VR. Our goals include robust enemy AI, a selection of weapons, and multiple game modes.   
+This project is going to be a combat simulation in which you fight various AI monsters using weapons in VR. Our goals include robust enemy AI, a selection of weapons, and multiple game modes. The player must attack enemy weak points in order to inflict damage, while avoiding taking damage from enemy attacks. 
   
 *Primary Contacts *  
 Name: Andrew Allen  

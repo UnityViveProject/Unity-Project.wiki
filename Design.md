@@ -5,7 +5,10 @@ Rough design of the main menu, with colored targets for the player to select wha
 Rough design of gameplay from player POV, with a monster attacking the player
 
 ![](http://i.imgur.com/yMp7EiN.png)  
-2nd Rough design of gameplay, this time a relational map showing game elements in relation to each other
+2nd Rough design of gameplay, this time a relational map showing game elements in relation to each other  
+
+![](http://i.imgur.com/LwkuHd4.png)  
+Finalized map of game elements.
 
 ![](http://i.imgur.com/KQYcnnV.png)  
 Rough design of the Game Over screen, showing total score and enemy count, as well as giving player the option to restart or go back to the menu

@@ -12,3 +12,9 @@ Finalized map of game elements, showing enemy "weak points"
 
 ![](http://i.imgur.com/KQYcnnV.png)  
 Rough design of the Game Over screen, showing total score and enemy count, as well as giving player the option to restart or go back to the menu
+
+![](http://imgur.com/4iFLE9H)
+Second iteration of the main menu targets floating in air. Cut a target to select one.
+
+![](http://imgur.com/fzGLpdb) 
+Second iteration of the death screen.  Cut a hanging banner to select one.

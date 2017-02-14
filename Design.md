@@ -8,7 +8,7 @@ Rough design of gameplay from player POV, with a monster attacking the player
 2nd Rough design of gameplay, this time a relational map showing game elements in relation to each other  
 
 ![](http://i.imgur.com/LwkuHd4.png)  
-Finalized map of game elements.
+Finalized map of game elements, showing enemy "weak points"
 
 ![](http://i.imgur.com/KQYcnnV.png)  
 Rough design of the Game Over screen, showing total score and enemy count, as well as giving player the option to restart or go back to the menu

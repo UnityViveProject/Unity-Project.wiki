@@ -25,7 +25,7 @@
 * Worked with other team members to fine tune and bug fix the Enemy-Spawner.
 * Worked with other team members to create a preliminary failure state. Currently deletes player object when an enemy collides with player collider (Not sword collider). Should fix soon, currently very disorienting.
 
---Progression Report--
+--Progression Report--  
 A. Implemented the ability to defeat enemies, enemy spawner, better enemy AI and started work on a failure state.  
 B. I Coded the "defeat enemy" script, as well as configuring colliders to work with the script. Basic functionallity on Enemy Spawner object.  
 C. Implement full death screen, including scene change. Adding main menu scene and ability to respawn.  

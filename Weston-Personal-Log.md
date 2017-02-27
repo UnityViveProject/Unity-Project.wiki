@@ -1,15 +1,27 @@
-**2/7/17**- I've joined the Unity Vive Project.  I joined the group on GitHub and Slack.  
+**Week 2**- I've joined the Unity Vive Project.  I joined the group on GitHub and Slack.  
 
 Imported SteamVR into Unity.
 
 I created a terrain in Unity.  Using a stock assets I applied texture to the terrain, placed trees, grass and water. There was something wrong with the water shader, it was showing up as pink.  Messed around in the shader, and managed to get it to render the right color but water is not animated and has strange clipping around edges.
 
-**2/9/17**- Inserted a first person controller into project since I couldn't test the SteamVR assets without the Vive.  Applied a navmesh to the terrain and put some stock enemies in the project.  I set them to target the player controller, so they would follow around the player.
+Inserted a first person controller into project since I couldn't test the SteamVR assets without the Vive.  Applied a navmesh to the terrain and put some stock enemies in the project.  I set them to target the player controller, so they would follow around the player.
 
 Created a script so that in the player walked off the terrain and fell below a certain point they would be sent to one of a few random spawn points I placed on the map.
 
-**2/10/17**-Met with group in room 241.  We got the SteamVR plugin working inside Unity. We placed it inside the terrain I created in Unity.  It worked well but the textures and stock assets looked terrible in VR.
+Met with group in room 241.  We got the SteamVR plugin working inside Unity. We placed it inside the terrain I created in Unity.  It worked well but the textures and stock assets looked terrible in VR.
 
 We decided on a sword fighting game and talked about design.  One potential problem we talked about was how to handle colliding swords, since we would need to prevent the player from swinging there sword through and enemy sword. 
 
 Discussed the interview with the client.  We came up with a set of questions to ask.  Andy and Seth are planning on meeting with him tonight but I am unable to make it to the first meeting.
+
+**Week 3**- Created a persona page and description page in the wiki.
+
+Now have enemies that approach the player.  Deleted all the grass in the environment to improve performance.  
+
+Replaced one of the Vive controllers model with a sword from and asset store.
+
+**Week 4**- Replaced mesh collider on sword with box collider so that it would run smoother.  
+
+Created a enemy model and added the AI script to it.  
+
+Created enemy spawner.

@@ -24,13 +24,13 @@ Replaced one of the Vive controllers model with a sword from and asset store.
 
 Created a enemy model and added the AI script to it.  Made a script to delete enemies when the come in contact with the sword.
 
-Created enemy spawner. Created a script to delete the player object when an enemy collides with it.
+Created enemy spawner which can spawn enemies targeted at the player.  Created a script to delete the player object when an enemy collides with it. This is just a stand to simulate a losing game.
 
 **Progression Report**
 
 a)See above
 
-b)I created an enemy model in Blender and imported it into Unity.  I then attached a AI control script to it.
+b)I created an enemy model in Blender and imported it into Unity.  I then attached a AI control script to it and set the enemy to target the player.
 
 c)We want to create a death screen with the ability to restart.
 

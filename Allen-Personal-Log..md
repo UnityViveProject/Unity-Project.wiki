@@ -20,7 +20,7 @@
 2/19-2/24  
 * Completed delete enemy script and implemented, sword now able to "defeat" enemies.
 * Created "Enemy-Spawner" object that will create a set number of enemies upon game start.
+* Continued writing "equip weapon" script. Still requires bug testing before it can be implemented.
 * Met with other team members in 241 to better tweak enemy AI, no longer has to have a target manually set, but automatically tracks player when Enemy is created.
-* Continued writing "equip weapon" script. Still requires bug testing before it can be implemented. 
 * Worked with other team members to fine tune and bug fix the Enemy-Spawner.
 * Worked with other team members to create a preliminary failure state. Currently deletes player object when an enemy collides with player collider (Not sword collider). Should fix soon, currently very disorienting. 

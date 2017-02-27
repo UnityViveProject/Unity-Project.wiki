@@ -27,6 +27,6 @@
 
 --Progression Report--
 A. Implemented the ability to defeat enemies, enemy spawner, better enemy AI and started work on a failure state.  
-B. I Coded the "defeat enemy" script, as well as configuring colliders to work with the script. Basic functionallity on Enemy Spawner object.
-C. Implement full death screen, including scene change. Adding main menu scene and ability to respawn.
+B. I Coded the "defeat enemy" script, as well as configuring colliders to work with the script. Basic functionallity on Enemy Spawner object.  
+C. Implement full death screen, including scene change. Adding main menu scene and ability to respawn.  
 D. Edit Player Death script to call death screen scene and editing default scene to start scene. 

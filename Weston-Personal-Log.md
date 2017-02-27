@@ -22,6 +22,16 @@ Replaced one of the Vive controllers model with a sword from and asset store.
 
 **Week 4**- Replaced mesh collider on sword with box collider so that it would run smoother.  
 
-Created a enemy model and added the AI script to it.  
+Created a enemy model and added the AI script to it.  Made a script to delete enemies when the come in contact with the sword.
 
-Created enemy spawner.
+Created enemy spawner. Created a script to delete the player object when an enemy collides with it.
+
+**Progression Report**
+
+a)See above
+
+b)I created an enemy model in Blender and imported it into Unity.  I then attached a AI control script to it.
+
+c)We want to create a death screen with the ability to restart.
+
+d)Create death screen.

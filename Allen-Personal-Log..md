@@ -23,4 +23,10 @@
 * Continued writing "equip weapon" script. Still requires bug testing before it can be implemented.
 * Met with other team members in 241 to better tweak enemy AI, no longer has to have a target manually set, but automatically tracks player when Enemy is created.
 * Worked with other team members to fine tune and bug fix the Enemy-Spawner.
-* Worked with other team members to create a preliminary failure state. Currently deletes player object when an enemy collides with player collider (Not sword collider). Should fix soon, currently very disorienting. 
+* Worked with other team members to create a preliminary failure state. Currently deletes player object when an enemy collides with player collider (Not sword collider). Should fix soon, currently very disorienting.
+
+--Progression Report--
+A. Implemented the ability to defeat enemies, enemy spawner, better enemy AI and started work on a failure state.  
+B. I Coded the "defeat enemy" script, as well as configuring colliders to work with the script. Basic functionallity on Enemy Spawner object.
+C. Implement full death screen, including scene change. Adding main menu scene and ability to respawn.
+D. Edit Player Death script to call death screen scene and editing default scene to start scene. 

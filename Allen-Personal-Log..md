@@ -33,7 +33,10 @@
 * Downloaded "skeleton enemy" model from Unity asset store, hope to replace current "Ethan" model once animations are mapped.
 
 --Progression Report--  
-A. Changed enemy spawner behavior to use coroutines and the "WaitForSeconds" function. Replaced previous sword model with a custom made 3D model to improve performance. Made edits to geography of game area to improve performance. Began work on alternate enemy approach patterns with AI, needs more time and testing before implementation.  
-B. I began work on improving enemy AI, as well as creating the "Start" and "Death" scenes, as well as coding the transitions. Downloaded "skeleton enemy" model, and created easily used prefabs of "Player" game object and "Enemy" game objects. Created primitive "Score" system.  
-C. Complete the teleporting enemy AI, Fully implement "Skeleton" model in place of "Ethan" model. Create more artistic main and death screens, implement ability to exit game from respawn menu, create first full beta build.  
+A. Changed enemy spawner behavior to use coroutines and the "WaitForSeconds" function. Replaced previous sword model with a custom made 3D model to improve performance. Made edits to geography of game area to improve performance. Began work on alternate enemy approach patterns with AI, needs more time and testing before implementation.
+  
+B. I began work on improving enemy AI, as well as creating the "Start" and "Death" scenes, as well as coding the transitions. Downloaded "skeleton enemy" model, and created easily used prefabs of "Player" game object and "Enemy" game objects. Created primitive "Score" system.
+  
+C. Complete the teleporting enemy AI, Fully implement "Skeleton" model in place of "Ethan" model. Create more artistic main and death screens, implement ability to exit game from respawn menu, create first full beta build.
+  
 D. I will be primarily working on the enemy AI and ability to exit application from respawn menu. 

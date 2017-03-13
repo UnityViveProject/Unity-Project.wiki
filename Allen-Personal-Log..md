@@ -37,6 +37,6 @@ A. Changed enemy spawner behavior to use coroutines and the "WaitForSeconds" fun
   
 B. I began work on improving enemy AI, as well as creating the "Start" and "Death" scenes, as well as coding the transitions. Downloaded "skeleton enemy" model, and created easily used prefabs of "Player" game object and "Enemy" game objects. Created primitive "Score" system.
   
-C. Complete the teleporting enemy AI, Fully implement "Skeleton" model in place of "Ethan" model. Create more artistic main and death screens, implement ability to exit game from respawn menu, create first full beta build.
+C. Complete the teleporting enemy AI, Fully implement "Skeleton" model in place of "Ethan" model. Create more artistic main and death screens, implement ability to exit game from respawn menu, make scoring system visible, create first full beta build.
   
-D. I will be primarily working on the enemy AI and ability to exit application from respawn menu. 
+D. I will be primarily working on the enemy AI, scoring system and ability to exit application from respawn menu. 

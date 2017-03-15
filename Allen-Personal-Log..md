@@ -28,15 +28,15 @@
 2/25-3/13
 * Fixed enemy spawner functionality, will now spawn enemies every few seconds rather than only once upon scene initialization.  
 * Added rudimentary "Score" system, currently player is unable to see current score, score increments upon every run of the "Kill Enemy" script.  
-* Added in intro area and respawn area, with touch activated buttons. Areas are currently placeholder.  
+* Added in intro area and respawn area, with touch activated buttons.
 * Began work on more advanced enemy AI that can "teleport" (translate enemy X and Y coordinates in relation to players X coordinate). Currently unpredictable, will require more testing and logic fixing.
 * Downloaded "skeleton enemy" model from Unity asset store, hope to replace current "Ethan" model once animations are mapped.
 
 --Progression Report--  
 A. Changed enemy spawner behavior to use coroutines and the "WaitForSeconds" function. Replaced previous sword model with a custom made 3D model to improve performance. Made edits to geography of game area to improve performance. Began work on alternate enemy approach patterns with AI, needs more time and testing before implementation.
   
-B. I began work on improving enemy AI, as well as creating the "Start" and "Death" scenes, as well as coding the transitions. Downloaded "skeleton enemy" model, and created easily used prefabs of "Player" game object and "Enemy" game objects. Created primitive "Score" system.
+B. I began work on improving enemy AI, as well as creating the "Start" and "Death" scenes, as well as coding the transitions. Downloaded "skeleton enemy" model, and created easily used prefabs of "Player" game object and "Enemy" game objects. Created primitive "Score" system. implemented ability to exit game from "Death" scene. created first full alpha build.
   
-C. Complete the teleporting enemy AI, Fully implement "Skeleton" model in place of "Ethan" model. Create more artistic main and death screens, implement ability to exit game from respawn menu, make scoring system visible, create first full beta build.
+C. Work on enemy tracking, (AI currently seems to track collider object, not player object) Complete the teleporting enemy AI, Fully implement "Skeleton" model in place of "Ethan" model. make scoring system visible to player and carry over between scenes.
   
-D. I will be primarily working on the enemy AI, scoring system and ability to exit application from respawn menu. 
+D. I will be primarily working on the enemy AI and scoring system 

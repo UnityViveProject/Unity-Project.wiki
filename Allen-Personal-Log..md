@@ -30,13 +30,19 @@
 * Added rudimentary "Score" system, currently player is unable to see current score, score increments upon every run of the "Kill Enemy" script.  
 * Added in intro area and respawn area, with touch activated buttons.
 * Began work on more advanced enemy AI that can "teleport" (translate enemy X and Y coordinates in relation to players X coordinate). Currently unpredictable, will require more testing and logic fixing.
-* Downloaded "skeleton enemy" model from Unity asset store, hope to replace current "Ethan" model once animations are mapped.
+* Downloaded "skeleton enemy" model from Unity asset store, hope to replace current "Ethan" model once animations are mapped.  
+
+3/15-3/22  
+* Finished and implemented "Teleport Enemy" script, translates X position when enemy gets within certain distance of player.  
+* Added shield object from Unity asset store to left controller.  
+* Made edits to collider to sizes to more accurately fit models.  
+* Brainstormed ideas for more enemy types, developed pseudo-code.
 
 --Progression Report--  
-A. Changed enemy spawner behavior to use coroutines and the "WaitForSeconds" function. Replaced previous sword model with a custom made 3D model to improve performance. Made edits to geography of game area to improve performance. Began work on alternate enemy approach patterns with AI, needs more time and testing before implementation.
+A. Added teleporting enemies and shield object. Changed colliders on models. Added new enemy model with animations. 
   
-B. I began work on improving enemy AI, as well as creating the "Start" and "Death" scenes, as well as coding the transitions. Downloaded "skeleton enemy" model, and created easily used prefabs of "Player" game object and "Enemy" game objects. Created primitive "Score" system. implemented ability to exit game from "Death" scene. created first full alpha build.
+B. I wrote and implemented the "Teleport" enemy function, and attached the shield model to the left controller.
   
-C. Work on enemy tracking, (AI currently seems to track collider object, not player object) Complete the teleporting enemy AI, Fully implement "Skeleton" model in place of "Ethan" model. make scoring system visible to player and carry over between scenes.
+C. Finish implementing the scoring system, Finish the "dying" enemy animation, tweak colliders on shield and player, implement flying enemies currently being developed. Work on randomized enemy spawns. (Spawner will change positions every X number of enemies spawned.) Experiment with adding audio components. 
   
-D. I will be primarily working on the enemy AI and scoring system 
+D. I will be primarily working on the enemy AI and scoring system. 

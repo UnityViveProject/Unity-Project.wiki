@@ -44,3 +44,15 @@ b. I added to the spawner script to make it spawn enemies at intervals.  I fixed
 c. Add to AI script.  Get enemies to stop and attack.  Add animations
 
 d. Work on attack animation and trigger hit box.
+
+**Week 6 Personal Log**
+Created a new enemy model that because the previous one had too many polygons and was hurting performance.  Made a run and die animation in Blender and imported them into Unity.  Dog enemies now teleport to side once the get a certain distance away. Tried to implement a death animation but was unable to get it to trigger.
+
+**Progression Report**
+a. see above
+
+b. I created a new version of the enemy model. I started to learn rigging and animation in Blender. I make skeleton for the enemy model. I created a run and die animation.  I imported the new model into Unity and animation.  I set the run animation to loop continuously.  Created a script to get the death animation to play but was unable to get it working.
+
+c. We would like to create new enemy types and implement a shield for the second controller.
+
+d. I'm going to look into simplifying to AI controller.  Start working on new enemy type. 

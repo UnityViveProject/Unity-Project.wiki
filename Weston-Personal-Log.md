@@ -56,3 +56,6 @@ b. I created a new version of the enemy model. I started to learn rigging and an
 c. We would like to create new enemy types and implement a shield for the second controller.
 
 d. I'm going to look into simplifying to AI controller.  Start working on new enemy type. 
+
+**Week 6 Personal Log**
+Created a new spawner that this pick random points on the map spawn enemies as long as they are a certain distance from the player.  Created a new scene.  Had problems with the new spawning enemies under terrain.  So replaced it with a spawner that will choose a point randomly from a list of positions.  Implemented a new fly enemy.  Created a model and animations from the flying enemy.

@@ -36,13 +36,19 @@
 * Finished and implemented "Teleport Enemy" script, translates X position when enemy gets within certain distance of player.  
 * Added shield object from Unity asset store to left controller.  
 * Made edits to collider to sizes to more accurately fit models.  
-* Brainstormed ideas for more enemy types, developed pseudo-code.
+* Brainstormed ideas for more enemy types, developed pseudo-code.  
+
+3/23-3/29  
+* Fixed shield collider, now blocks enemies.  
+* Added in flying enemies, will have to add actual enemy model 
+* Added sound effects to enemy NPC's, some placeholder sounds 
+* Textured enemy models with default texture
 
 --Progression Report--  
-A. Added teleporting enemies and shield object. Changed colliders on models. Added new enemy model with animations. 
+A. Fixed shield object to block enemies, created new game scene, added in flying enemy with placeholder model, implemented sound effects for enemy NPC's. Added script to change function location, textured enemy NPC's
   
-B. I wrote and implemented the "Teleport" enemy function, and attached the shield model to the left controller.
+B. I fixed the shield object, added sound effects to enemies, and textured the enemies
   
-C. Finish implementing the scoring system, Finish the "dying" enemy animation, tweak colliders on shield and player, implement flying enemies currently being developed. Work on randomized enemy spawns. (Spawner will change positions every X number of enemies spawned.) Experiment with adding audio components. 
+C. Finish implementing the scoring system, Finish the "dying" enemy animation, 
   
-D. I will be primarily working on the enemy AI and scoring system. 
+D. I will be working primarily on the scoring system.

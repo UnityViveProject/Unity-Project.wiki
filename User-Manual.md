@@ -1,1 +1,1 @@
-Follow Link the Manual:https://docs.google.com/document/d/1widUwY-TQxpdaTPF7QII2luhSPwGa2ZbyqKWwKIz9r8/edit?usp=sharing
+Follow hyperlink to the Manual:https://docs.google.com/document/d/1widUwY-TQxpdaTPF7QII2luhSPwGa2ZbyqKWwKIz9r8/edit?usp=sharing
